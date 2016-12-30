@@ -20,4 +20,4 @@ If someone you know has lost a loved one, sympathy flowers are a kind gesture to
 
 Buy flowers that are in season. They’re the freshest and hence the most affordable you can buy. Peonies, for example, are available all year round and are hence budget friendly. But we don’t recommend buying flowers from a petrol station or the local supermarket, only to save a few pounds. They’re imported months in advance and put in cold storage, which is why they’re cheap.
 
-**Author Bio : **Four Seasons are the best [florists in Aberdeen](http://www.fourseasonsaberdeen.co.uk/). They’ve been offering a huge range of floral arrangements for every occasion and more for over four decades.
+**Author Bio :** Four Seasons are the best [florists in Aberdeen](http://www.fourseasonsaberdeen.co.uk/). They’ve been offering a huge range of floral arrangements for every occasion and more for over four decades.
